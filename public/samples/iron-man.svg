@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FAF8F7"/>
+  <!-- Studio floor shadow -->
+  <ellipse cx="400" cy="492" rx="140" ry="20" fill="#E7E5E4"/>
+  <!-- Minimal gallery label -->
+  <text x="56" y="72" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" fill="#9CA3AF" letter-spacing="3">SET NO. 76206 · MARVEL</text>
+  <text x="56" y="102" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="600" fill="#18181B">Iron Man Figure</text>
+
+  <!-- Brick-built Iron Man Silhouette -->
+  <!-- Legs -->
+  <rect x="336" y="348" width="52" height="128" rx="8" fill="#B91C1C"/>
+  <rect x="412" y="348" width="52" height="128" rx="8" fill="#B91C1C"/>
+  <rect x="342" y="378" width="40" height="32" rx="4" fill="#EAB308"/>
+  <rect x="418" y="378" width="40" height="32" rx="4" fill="#EAB308"/>
+  <rect x="330" y="458" width="64" height="24" rx="6" fill="#991B1B"/>
+  <rect x="406" y="458" width="64" height="24" rx="6" fill="#991B1B"/>
+
+  <!-- Torso -->
+  <rect x="320" y="210" width="160" height="146" rx="14" fill="#DC2626"/>
+  <path d="M336 226 L464 226 L450 326 L350 326 Z" fill="#B91C1C"/>
+  <rect x="352" y="316" width="96" height="24" rx="6" fill="#EAB308"/>
+
+  <!-- Glowing Arc Reactor -->
+  <circle cx="400" cy="264" r="28" fill="#18181B"/>
+  <circle cx="400" cy="264" r="20" fill="#38BDF8"/>
+  <circle cx="400" cy="264" r="11" fill="#E0F2FE"/>
+
+  <!-- Arms & Shoulder Pauldrons -->
+  <rect x="266" y="216" width="46" height="44" rx="10" fill="#EAB308"/>
+  <rect x="488" y="216" width="46" height="44" rx="10" fill="#EAB308"/>
+  <rect x="268" y="256" width="42" height="106" rx="10" fill="#DC2626"/>
+  <rect x="490" y="256" width="42" height="106" rx="10" fill="#DC2626"/>
+  <circle cx="289" cy="368" r="14" fill="#38BDF8" opacity="0.9"/>
+  <circle cx="511" cy="368" r="14" fill="#38BDF8" opacity="0.9"/>
+
+  <!-- Helmet Head -->
+  <rect x="352" y="118" width="96" height="86" rx="16" fill="#DC2626"/>
+  <!-- Gold Faceplate -->
+  <path d="M366 130 L434 130 L438 192 L416 202 L384 202 L362 192 Z" fill="#FACC15"/>
+  <!-- Red Forehead Notch -->
+  <rect x="386" y="128" width="28" height="14" rx="3" fill="#DC2626"/>
+  <!-- Glowing Eyes -->
+  <rect x="372" y="156" width="20" height="8" rx="3" fill="#38BDF8"/>
+  <rect x="408" y="156" width="20" height="8" rx="3" fill="#38BDF8"/>
+  <!-- Chin Line -->
+  <rect x="382" y="182" width="36" height="5" rx="2" fill="#991B1B"/>
+
+  <text x="56" y="548" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#9CA3AF">381 PCS · CLICK 3D VIEW FOR INTERACTIVE MODEL</text>
+</svg>
